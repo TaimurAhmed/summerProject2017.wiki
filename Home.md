@@ -1,3 +1,6 @@
 # Welcome to the Artemis wiki!
 
-###  Click the Table of Contents on the side to find out more about the Project.
+###  Explore via Table of Contents on the right.
+
+
+This wiki contains details about Artemis, the license it is distributed under and the people behind it.
