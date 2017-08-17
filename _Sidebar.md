@@ -8,4 +8,4 @@
 * [Help](https://github.com/TaimurAhmed/summerProject2017/wiki/Help)
 
 
-* People Behind Artemis
+* [Team](https://github.com/TaimurAhmed/summerProject2017/wiki/Team)
