@@ -1,5 +1,5 @@
 # Table of Contents
-* [Home](https://github.com/TaimurAhmed/summerProject2017/wiki/Accessibility)
+* [Home](https://github.com/TaimurAhmed/summerProject2017/wiki)
 * [About](https://github.com/TaimurAhmed/summerProject2017/wiki/About)
 * [OER](https://github.com/TaimurAhmed/summerProject2017/wiki/OER)
 * [Accessibility](https://github.com/TaimurAhmed/summerProject2017/wiki/Accessibility)
