@@ -1,1 +1,1 @@
-WAI ARIA
+I've tried to make this project accessible using good practice, the WCAG 2.0 for the visually impaired and WAI-ARIA (via design patterns supported by the MDN to enable client side assistive technology.)
