@@ -1,1 +1,1 @@
-Web Credibility
+The UI benefits from Web Credibility principles to try and make the technology persuasive to users. For more info on persuasive tech and a succinct summary of Web Credibility principles follow [this link](https://credibility.stanford.edu/guidelines/), to the Stanford Persuasive Technology Lab's website.
