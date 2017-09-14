@@ -1,1 +1,3 @@
-Artemis is a Social Network for enabling blended pedagogy at the UoB.
+Artemis is a Social Network designed as a TEL solution for the CS department at UoB and dissemination as a public OER (OER as defined by UNESCO refers to an educational resource in the public domain, distributed under an open source license).
+
+There is an underlying pedagogical rationale that is meant to complement the use of a TEL solution and achieve the best possible pedagogical results i.e. via an instructor lead blended pedagogy that allows for the adaptation of instructor material, empowering users via a flexible pedagogy and tempered through the concept of an arbitrator moderated participatory learning model.
